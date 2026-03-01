@@ -1,0 +1,22 @@
+Starting...
+Loaded 8737 rows
+EDA: Rows: 8737, Columns: 11
+Metrics: {'pc1_var_ratio': 0.6154671805054373, 'pc2_var_ratio': 0.2025976304648037, 'cumulated_variance': 0.818064810970241, 'silhouette_pca_space': 0.4435448498509364}
+Extreme ratio: 0.0
+- Estimated probability of an extreme PM2.5 episode (>200 µg/m³): 0.0000
+- PCA cumulative variance captured by the first two components: 0.818
+- Silhouette score in PCA space (cluster separation): 0.444
+These numbers indicate a low‑dimensional structure in the air‑quality variables and distinct clusters that align with different urban exposure regimes.
+  Saved: C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\output_plots\pca_clusters.png
+  Saved: C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\output_plots\daily_profiles.png
+C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\graphics_output.py:81: UserWarning: Glyph 8209 (\N{NON-BREAKING HYPHEN}) missing from font(s) Arial.
+  plt.tight_layout()
+C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\graphics_output.py:83: UserWarning: Glyph 8209 (\N{NON-BREAKING HYPHEN}) missing from font(s) Arial.
+  plt.savefig(out_path, dpi=100)
+  Saved: C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\output_plots\pm25_histogram.png
+C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\graphics_output.py:98: UserWarning: Glyph 8209 (\N{NON-BREAKING HYPHEN}) missing from font(s) Arial.
+  plt.tight_layout()
+C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\graphics_output.py:100: UserWarning: Glyph 8209 (\N{NON-BREAKING HYPHEN}) missing from font(s) Arial.
+  plt.savefig(out_path, dpi=100)
+  Saved: C:\Users\Admin\OneDrive\Documents\23F-3003_23f-3078_A2\output_plots\pm25_ccdf_tail.png
+DONE
